@@ -1,0 +1,26 @@
+{
+  "name": "shiku",
+  "version": "1.0.0",
+  "description": "离线的历代诗歌库",
+  "scripts": {
+    "base": "node scripts/build-base.mjs",
+    "build": "npm run base && node build.mjs",
+    "mac": "npm run base && node build.mjs --mac",
+    "win": "npm run base && node build.mjs --win",
+    "test": "node --test test/core.test.mjs test/store.test.mjs test/parts.test.mjs test/shinang.test.mjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2",
+    "esbuild": "^0.28.2",
+    "linkedom": "^0.18.15",
+    "playwright-core": "^1.66.1"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "opencc-js": "^1.4.2",
+    "pinyin-pro": "^3.29.5",
+    "preact": "^11.3.0"
+  },
+  "private": true
+}
